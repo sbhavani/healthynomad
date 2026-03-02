@@ -1,3 +1,12 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+html, body, #root {
+  background-color: #F8F9FA !important;
+  color: #1F2937 !important;
+}
+
+* {
+  background-color: transparent;
+}
